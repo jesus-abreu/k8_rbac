@@ -1,0 +1,354 @@
+0
+response_code
+user_kubernetes-admin
+user_system:anonymous
+user_system:apiserver
+user_system:kube-controller-manager
+user_system:kube-scheduler
+user_system:node:k8s-master-perfspec
+user_system:node:k8s-node-1-perfspec
+user_system:node:k8s-node-2-perfspec
+user_system:serviceaccount:argo-cd:argocd-application-controller
+user_system:serviceaccount:argo-cd:argocd-applicationset-controller
+user_system:serviceaccount:argo-cd:argocd-dex-server
+user_system:serviceaccount:argo-cd:argocd-notifications-controller
+user_system:serviceaccount:argo-cd:argocd-server
+user_system:serviceaccount:cert-manager:my-cert-manager
+user_system:serviceaccount:cert-manager:my-cert-manager-cainjector
+user_system:serviceaccount:cert-manager:my-cert-manager-startupapicheck
+user_system:serviceaccount:cert-manager:my-cert-manager-webhook
+user_system:serviceaccount:consul:my-consul-consul-webhook-cert-manager
+user_system:serviceaccount:datadog:my-datadog-cluster-agent
+user_system:serviceaccount:external-dns:my-external-dns
+user_system:serviceaccount:fluent-bit:my-fluent-bit
+user_system:serviceaccount:gatekeeper-system:gatekeeper-admin
+user_system:serviceaccount:ingress-nginx:my-ingress-nginx
+user_system:serviceaccount:ingress-nginx:my-ingress-nginx-admission
+user_system:serviceaccount:kube-flannel:flannel
+user_system:serviceaccount:kube-prometheus-stack:my-kube-prometheus-stack-admission
+user_system:serviceaccount:kube-prometheus-stack:my-kube-prometheus-stack-grafana
+user_system:serviceaccount:kube-prometheus-stack:my-kube-prometheus-stack-kube-state-metrics
+user_system:serviceaccount:kube-prometheus-stack:my-kube-prometheus-stack-operator
+user_system:serviceaccount:kube-prometheus-stack:my-kube-prometheus-stack-prometheus
+user_system:serviceaccount:kube-system:attachdetach-controller
+user_system:serviceaccount:kube-system:clusterrole-aggregation-controller
+user_system:serviceaccount:kube-system:coredns
+user_system:serviceaccount:kube-system:cronjob-controller
+user_system:serviceaccount:kube-system:daemon-set-controller
+user_system:serviceaccount:kube-system:deployment-controller
+user_system:serviceaccount:kube-system:disruption-controller
+user_system:serviceaccount:kube-system:endpoint-controller
+user_system:serviceaccount:kube-system:endpointslice-controller
+user_system:serviceaccount:kube-system:generic-garbage-collector
+user_system:serviceaccount:kube-system:job-controller
+user_system:serviceaccount:kube-system:kube-proxy
+user_system:serviceaccount:kube-system:namespace-controller
+user_system:serviceaccount:kube-system:node-controller
+user_system:serviceaccount:kube-system:persistent-volume-binder
+user_system:serviceaccount:kube-system:pvc-protection-controller
+user_system:serviceaccount:kube-system:replicaset-controller
+user_system:serviceaccount:kube-system:resourcequota-controller
+user_system:serviceaccount:kube-system:root-ca-cert-publisher
+user_system:serviceaccount:kube-system:service-account-controller
+user_system:serviceaccount:kube-system:statefulset-controller
+user_system:serviceaccount:kubernetes-dashboard:my-kubernetes-dashboard
+user_system:serviceaccount:loki-stack:my-loki-stack-promtail
+user_system:serviceaccount:metallb:my-metallb-controller
+user_system:serviceaccount:metallb:my-metallb-speaker
+user_system:serviceaccount:metrics-server:my-metrics-server
+user_system:serviceaccount:prometheus:my-prometheus-kube-state-metrics
+user_system:serviceaccount:promtail:my-promtail
+user_system:serviceaccount:vault:my-vault-agent-injector
+user_system:serviceaccount:velero:my-velero-server-upgrade-crds
+user_unknown
+verb_create
+verb_delete
+verb_deletecollection
+verb_get
+verb_list
+verb_patch
+verb_update
+verb_watch
+resource_addresspools
+resource_alertmanagerconfigs
+resource_alertmanagers
+resource_apdoslogconfs
+resource_apdospolicies
+resource_apiservices
+resource_aplogconfs
+resource_applications
+resource_applicationsets
+resource_appolicies
+resource_appprojects
+resource_apusersigs
+resource_assign
+resource_assignmetadata
+resource_backuprepositories
+resource_backups
+resource_backupstoragelocations
+resource_bfdprofiles
+resource_bgpadvertisements
+resource_bgppeers
+resource_certificaterequests
+resource_certificates
+resource_certificatesigningrequests
+resource_challenges
+resource_clusterissuers
+resource_clusterrolebindings
+resource_clusterroles
+resource_clusterworkflowtemplates
+resource_communities
+resource_componentstatuses
+resource_configmaps
+resource_configs
+resource_constraintpodstatuses
+resource_constrainttemplatepodstatuses
+resource_constrainttemplates
+resource_controllerrevisions
+resource_cronjobs
+resource_cronworkflows
+resource_csidrivers
+resource_csinodes
+resource_csistoragecapacities
+resource_customresourcedefinitions
+resource_daemonsets
+resource_deletebackuprequests
+resource_deployments
+resource_dnsendpoints
+resource_dosprotectedresources
+resource_downloadrequests
+resource_endpoints
+resource_endpointslices
+resource_engineimages
+resource_engines
+resource_events
+resource_exportedservices
+resource_flowschemas
+resource_globalconfigurations
+resource_grafanaagents
+resource_horizontalpodautoscalers
+resource_ingressclasses
+resource_ingressclassparams
+resource_ingresses
+resource_ingressgateways
+resource_ingressroutes
+resource_ingressroutetcps
+resource_ingressrouteudps
+resource_integrations
+resource_ipaddresspools
+resource_issuers
+resource_jobs
+resource_l2advertisements
+resource_leases
+resource_limitranges
+resource_logsinstances
+resource_meshes
+resource_metricsinstances
+resource_middlewares
+resource_middlewaretcps
+resource_modifyset
+resource_mutatingwebhookconfigurations
+resource_mutatorpodstatuses
+resource_namespaces
+resource_networkpolicies
+resource_nodes
+resource_orders
+resource_persistentvolumeclaims
+resource_persistentvolumes
+resource_poddisruptionbudgets
+resource_podlogs
+resource_podmonitors
+resource_pods
+resource_podsecuritypolicies
+resource_podtemplates
+resource_podvolumebackups
+resource_podvolumerestores
+resource_policies
+resource_priorityclasses
+resource_prioritylevelconfigurations
+resource_probes
+resource_prometheuses
+resource_prometheusrules
+resource_providers
+resource_proxydefaults
+resource_replicas
+resource_replicasets
+resource_replicationcontrollers
+resource_resourcequotas
+resource_restores
+resource_rolebindings
+resource_roles
+resource_runtimeclasses
+resource_schedules
+resource_secrets
+resource_serverstatusrequests
+resource_serverstransports
+resource_serviceaccounts
+resource_servicedefaults
+resource_serviceintentions
+resource_servicemonitors
+resource_serviceresolvers
+resource_servicerouters
+resource_services
+resource_servicesplitters
+resource_statefulsets
+resource_storageclasses
+resource_subjectaccessreviews
+resource_targetgroupbindings
+resource_terminatinggateways
+resource_thanosrulers
+resource_tlsoptions
+resource_tlsstores
+resource_tokenreviews
+resource_traefikservices
+resource_transportservers
+resource_unknown
+resource_validatingwebhookconfigurations
+resource_virtualserverroutes
+resource_virtualservers
+resource_volumeattachments
+resource_volumes
+resource_volumesnapshotlocations
+resource_workflowartifactgctasks
+resource_workfloweventbindings
+resource_workflows
+resource_workflowtaskresults
+resource_workflowtasksets
+resource_workflowtemplates
+namespace_airflow
+namespace_argo-cd
+namespace_argo-workflows
+namespace_artifact-hub
+namespace_aws-load-balancer-controller
+namespace_cert-manager
+namespace_cilium
+namespace_cluster
+namespace_cluster-autoscaler
+namespace_consul
+namespace_datadog
+namespace_default
+namespace_elasticsearch
+namespace_external-dns
+namespace_fluent-bit
+namespace_gatekeeper-system
+namespace_gitlab
+namespace_gitlab-runner
+namespace_grafana
+namespace_harbor
+namespace_ingress-nginx
+namespace_jenkins
+namespace_kafka
+namespace_keycloak
+namespace_kibana
+namespace_kube-flannel
+namespace_kube-node-lease
+namespace_kube-prometheus-stack
+namespace_kube-public
+namespace_kube-system
+namespace_kubernetes-dashboard
+namespace_kubeview
+namespace_loki
+namespace_loki-stack
+namespace_longhorn
+namespace_mariadb
+namespace_metallb
+namespace_metrics-server
+namespace_minio
+namespace_mongodb
+namespace_mysql
+namespace_nextcloud
+namespace_nexus-repository-manager
+namespace_nfs-server-provisioner
+namespace_nfs-subdir-external-provisioner
+namespace_nginx
+namespace_nginx-ingress
+namespace_oauth2-proxy
+namespace_pgadmin4
+namespace_pihole
+namespace_postgresql
+namespace_postgresql-ha
+namespace_prometheus
+namespace_promtail
+namespace_rabbitmq
+namespace_rancher
+namespace_redis
+namespace_sonarqube
+namespace_thanos
+namespace_traefik
+namespace_vault
+namespace_velero
+namespace_wordpress
+subresource_binding
+subresource_none
+subresource_scale
+subresource_status
+subresource_token
+stage_ResponseComplete
+stage_ResponseStarted
+userAgent_Fluent-Bit
+userAgent_Go-http-client/2.0
+userAgent_OpenAPI-Generator/25.3.0/python
+userAgent_Prometheus/2.41.0
+userAgent_Prometheus/2.7.0
+userAgent_Prometheus/2.7.1
+userAgent_PrometheusOperator/0.62.0
+userAgent_argocd-application-controller/v2.5.8+bbe870f (linux/amd64)
+userAgent_argocd-applicationset-controller/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_argocd-dex/v2.5.8+bbe870f (linux/amd64)
+userAgent_argocd-notifications-controller/v2.5.8+bbe870f (linux/amd64)
+userAgent_argocd-server/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_cainjector/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_cainjector/v0.0.0 (linux/amd64) kubernetes/$Format/leader-election
+userAgent_cert-manager-leader-election/v1.11.0 (linux/amd64) cert-manager/2a0ef53b06e183356d922cd58af2510d8885bef5
+userAgent_cert-manager/v1.11.0 (linux/amd64) cert-manager/2a0ef53b06e183356d922cd58af2510d8885bef5
+userAgent_consul-k8s-control-plane/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_controller/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_coredns/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_ctl/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_dashboard/v2.7.0
+userAgent_datadog-cluster-agent/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_external-dns/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_flanneld/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_gatekeeper/latest (linux/amd64) /
+userAgent_helm/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_kube-apiserver/v1.23.15 (linux/amd64) kubernetes/b84cb8a
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/controller-discovery
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/kube-controller-manager
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/leader-election
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/metadata-informers
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/shared-informers
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:attachdetach-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:clusterrole-aggregation-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:cronjob-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:daemon-set-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:deployment-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:disruption-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:endpoint-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:endpointslice-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:generic-garbage-collector
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:job-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:namespace-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:node-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:persistent-volume-binder
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:pvc-protection-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:replicaset-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:resourcequota-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:root-ca-cert-publisher
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:service-account-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/system:serviceaccount:kube-system:statefulset-controller
+userAgent_kube-controller-manager/v1.23.15 (linux/amd64) kubernetes/b84cb8a/tokens-controller
+userAgent_kube-probe/1.23
+userAgent_kube-proxy/v1.23.15 (linux/amd64) kubernetes/b84cb8a
+userAgent_kube-scheduler/v1.23.15 (linux/amd64) kubernetes/b84cb8a
+userAgent_kube-scheduler/v1.23.15 (linux/amd64) kubernetes/b84cb8a/leader-election
+userAgent_kube-scheduler/v1.23.15 (linux/amd64) kubernetes/b84cb8a/scheduler
+userAgent_kube-webhook-certgen/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_kubectl/v1.23.14 (linux/amd64) kubernetes/3321ffc
+userAgent_kubectl/v1.23.15 (linux/amd64) kubernetes/b84cb8a
+userAgent_kubelet/v1.23.14 (linux/amd64) kubernetes/3321ffc
+userAgent_metrics-server/v0.6.2 (linux/amd64) kubernetes/8cabbee
+userAgent_nginx-ingress-controller/v1.5.1 (linux/amd64) ingress-nginx/d003aae913cc25f375deb74f898c7f3c65c06f05
+userAgent_speaker/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_v2.7.0
+userAgent_vault-k8s/v0.0.0 (linux/amd64) kubernetes/$Format
+userAgent_webhook/v0.0.0 (linux/amd64) kubernetes/$Format
